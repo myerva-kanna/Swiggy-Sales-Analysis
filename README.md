@@ -6,10 +6,8 @@ This project performs an end-to-end business analysis of Swiggy food delivery da
 _______________________________________________________________________________________________________________________
 
 🎯 Business Objectives
-Ensure data quality through validation and cleaning
-Build an analytics-ready Star Schema
-Track key performance indicators (KPIs)
-Perform deep-dive analysis across time, location, food, and customer spend
+
+Ensure data quality through validation and cleaning                                                                Build an analytics-ready Star Schema                                                                                Track key performance indicators (KPIs)                                                                              Perform deep-dive analysis across time, location, food, and customer spend
 Enable data-driven decision-making for growth and optimization
 _______________________________________________________________________________________________________________________
 
